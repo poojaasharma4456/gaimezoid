@@ -1,0 +1,645 @@
+@import url(https://db.onlinewebfonts.com/c/cf3fb387331afda8f5d7f9c8dea3cd13?family=Jaturat);
+@import url(https://db.onlinewebfonts.com/c/b9bdac589c0d3aac828fd3a15108b61a?family=Clear+Sans);
+
+/* global css start */
+html {
+  font-size: 16px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Clear Sans";
+  background-color: #000;
+
+}
+a {
+  text-decoration: none;
+  color: #000;
+}
+img {
+  width: 100%;
+}
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+.container {
+  max-width: 82.5rem;
+  width: 100%;
+  margin: 0 auto;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+h1, h2, h3, h4, h5, h6{
+  font-family: "Jaturat";
+}
+
+.ptb-70 {
+  padding: 4.375rem 0;
+}
+.ptb-100{
+  padding: 120px 0;
+}
+.section{
+  min-height: 100vh;
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  overflow: hidden;
+}
+.row{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.col-md-6{
+  width: 48%;
+}
+.text-center{
+  text-align: center;
+}
+/* global css end */
+
+
+/* header section css start */
+.site-logo img {
+  max-width: 18.75rem;
+}
+
+.main-nav ul li a {
+  font-size: 1.0625rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #fff;
+  font-family: "Jaturat";
+  transition: all 0.3s linear;
+}
+.main-nav ul li a:hover, .main-nav ul li a.active{
+  color: #f1dd21;
+}
+.main-nav ul{
+  display: flex;
+  align-items: center;
+}
+.main-nav ul li{
+  padding: 0 0.9375rem;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.site-header {
+  position: fixed;
+  width: 100%;
+  top: 1.5625rem;
+  z-index: 99;
+}
+.site-header.scrolled {
+  background: #000;
+  padding: 15px 0;
+  top: 0;
+  box-shadow: rgb(255 255 255 / 35%) 0px 5px 15px;
+}
+.toggle, .close{
+  display: none;
+}
+/* header section css end */
+
+/* banner section css start */
+.site-banner{
+  background-image: url(../images/hero-banner.gif);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+}
+.banner-wrap{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.banner-text h1 {
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  color: #f1dd21;
+  text-align: center;
+  font-style: italic;
+  font-weight: 600;
+}
+.banner-text {
+  max-width: 56.25rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.view-btn{
+  background-color: #6bfff7;
+  font-size: 1.125rem;
+  font-family: "Jaturat";
+  font-style: italic;
+  text-transform: uppercase;
+  padding: 1.375rem  0.625rem;
+  font-weight: 600;
+  display: inline-block;
+  border-radius: 40px;
+  width: 12.5rem;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  margin: 0 0.625rem;
+  transition: all 0.3s linear;
+}
+.signup-btn, .view-btn:hover{
+  background-color: #fe3fa0;
+  color: #fff;
+}
+.signup-btn:hover{
+  background-color: #6bfff7;
+color: #000;
+}
+.banner-btn{
+  margin-top: 3.125rem;
+}
+/* banner section css end */
+/* experience section css start */
+.site-heading h2 {
+  color: #6bfff7;
+  text-transform: uppercase;
+  font-size: 3.75rem;
+  font-weight: 600;
+  font-style: italic;
+
+}
+
+.experience-text p{
+  font-size: 1.125rem;
+  color: #fff;
+  line-height: 1.6;
+}
+.site-heading {
+  margin-bottom: 1.875rem;
+}
+.experience-img {
+  text-align: center;
+  background-image: url(../images/exp-img-bg.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.experience-img  img{
+  height: 28.125rem;
+  width: 28.125rem;
+  overflow: hidden;
+  border-radius: 50%;
+}
+.experience-text {
+  margin-top: 1.875rem;
+}
+/* experience section end */
+
+/* featured games section csss start */
+.feature-con{
+  background-color: #fe40bd;
+  position: relative;
+  z-index: 9;
+  max-width: 65.625rem;
+  margin: auto;
+}
+.featured-img {
+  height: 11.875rem;
+  width: 11.875rem;
+  background-color: #fff;
+  border-radius: 15px 70px 15px 70px;
+  overflow: hidden;
+  padding: 0.5rem;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 8px 2px;
+}
+.featured-img img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.featured-box {
+  margin: 0.625rem 0.625rem;
+  transition: all 0.3s linear;
+
+}
+.featured-wrap{
+  display: flex;
+  flex-wrap: wrap;
+}
+.featured-box:hover{
+  transform: translateY(-5px);
+
+}
+.feature-sec{
+  position: relative;
+}
+.featured-top-left {
+  position: absolute;
+  top: -10%;
+  left: -7%;
+  width: 32%;
+  transform: rotate(56deg);
+}
+.featured-top-right {
+  position: absolute;
+  top: -4%;
+  right: -9%;
+  width: 32%;
+  transform: rotate(106deg);
+}
+.featured-bottom-left {
+  position: absolute;
+  bottom: -30%;
+  left: -5%;
+  width: 32%;
+  transform: rotate(35deg);
+}
+.featured-bottom-right {
+  position: absolute;
+  bottom: -9%;
+  right: -6%;
+  width: 32%;
+  transform: rotate(19deg);
+}
+/* featured games section end */
+
+/* why choose us section css start */
+
+.choose-bx {
+  background-image: url(../images/choose-bg.png);
+  background-position: center;
+  width: 20rem;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  padding: 2.5rem 1.875rem;
+  height: auto;
+  transition: all 0.3s linear;
+}
+.choose-bx:hover{
+  transform: translateY(-8px);
+
+}
+.choose-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #000;
+}
+.choose-wrap {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 3.125rem;
+}
+/* why choose us section end */
+
+/* newsletter section css start */
+.site-heading h4 {
+  color: #6bfff7;
+  text-transform: uppercase;
+  font-size: 1.6875rem;
+  font-weight: 600;
+  font-style: italic;
+}
+.newsletter-sec  .site-heading h2{
+  color: #f1dd21;
+}
+.newsletter-img {
+  max-width: 18.75rem;
+  margin: auto;
+  margin-top: 8.125rem;
+}
+/* newsletter section css end */
+
+/* footer section css start */
+
+.disclaimer-text h3{
+  color: #6bfff7;
+  text-transform: uppercase;
+  font-size: 1.6875rem;
+  font-weight: 600;
+  font-style: italic;
+  margin-bottom: 1.25rem;
+}
+.disclaimer-text p{
+  color: #fff;
+  margin-bottom: 0.625rem;
+  font-size: 1rem;
+}
+
+
+
+.social-links ul li a img {
+  filter: brightness(0.5) invert(1);
+  transition: all 0.3s linear;
+
+}
+.social-links ul li a{
+  height: 2.1875rem;
+  width: 2.1875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  border: 2px solid #fff;
+  border-radius: 4px;
+  transition: all 0.3s linear;
+}
+.social-links ul li a:hover{
+  background-color: #f1dd21;
+  border-color: #f1dd21;
+}
+.social-links ul li a:hover img{
+  filter: brightness(1) invert(0);
+
+}
+.social-links ul{
+  display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.footer-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 3.125rem;
+  flex-wrap: wrap;
+}
+
+.footer-links ul li a {
+  color: #fff;
+  font-size: 1rem;
+  text-transform: uppercase;
+  transition: all 0.3s linear;
+
+}
+.footer-links ul li a:hover{
+  color: #f1dd21;
+}
+.footer-links ul{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.site-footer{
+  box-shadow: rgb(255 255 255 / 35%) 0px 5px 15px;
+  padding: 4.375rem 0 1.875rem;
+}
+.copy-right p {
+  font-size: 1rem;
+  color: #bfbfbf;
+}
+
+.ssl-logo{
+  max-width: 9.375rem;
+}
+.copy-right {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #777;
+  margin-top: 3.125rem;
+  padding-top: 1.875rem;
+}
+/* footer section css end */
+
+/* about us page css start */
+.about-main .site-heading h2 {
+  color: #ffffff;
+  font-size: 3.125rem;
+  margin-bottom: 1.5625rem;
+}
+.about-main .site-heading h4{
+  font-size: 1.375rem;
+  margin-bottom: 0.9375rem;
+}
+/* about us page css end */
+
+/* contact us page css start */
+
+.contact-wrap p, .contact-wrap p a, .contact-wrap ul li a {
+    color: #6bfff7;
+    text-transform: uppercase;
+    font-size: 1rem;
+    font-weight: 600;
+    font-style: italic;
+    text-align: center;
+}
+.contact-wrap{
+  text-align: center;
+  margin: 0.9375rem 0px;
+}
+.contact-wrap ul li a img{
+  filter: brightness(0) invert(1);
+  height: 2.1875rem;
+  width: 2.1875rem;
+  border: 2px solid #fff;
+  padding: 5px;
+  border-radius: 5px;
+}
+.contact-wrap ul li a{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: 1.25rem 0;
+}
+.contact-form {
+  max-width: 50rem;
+  margin: auto;
+  text-align: center;
+}
+.form-group label {
+  display: block;
+  color: #6bfff7;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-style: italic;
+  margin-bottom: 5px;
+text-align: left;
+}
+.form-group input, .form-group textarea {
+  width: 100%;
+  height: 3rem;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  padding: 0.9375rem;
+}
+.form-group textarea{
+  height: 15.625rem;
+}
+.form-group {
+  margin: 1.25rem 0;
+}
+.submit-btn button {
+  padding: 0.9375rem 2.5rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  background: #6bfff7;
+  border: 2px solid #6bfff7;
+  border-radius: 50px;
+  transition: all 0.3s linear;
+  cursor: pointer;
+}
+.submit-btn button:hover{
+  background-color: transparent;
+  color: #6bfff7;
+}
+.contact-wrap ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+/* contact us page css end */
+/* privacy page css start */
+.privacy-main .site-heading h2 {
+  color: #6bfff7;
+  text-transform: uppercase;
+  font-size: 2.5rem;
+  font-weight: 600;
+  font-style: italic;
+}
+.privacy-main .site-heading {
+  max-width: 50rem;
+  margin: auto;
+  margin-bottom: 1.875rem;
+
+}
+.privacy-wrap {
+  margin: 1.875rem
+   0;
+}
+.privacy-wrap p{
+  font-size: 1rem;
+  color: #fff;
+  margin-bottom: 0.625rem;
+  line-height: 1.6;
+}
+
+.privacy-wrap ul{
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin: 0.625rem 0;
+}
+.privacy-wrap ul li{
+  font-size: 1rem;
+  color: #fff;
+  padding: 5px 0;
+}
+.privacy-wrap ul li::marker{
+  color: #6bfff7;
+}
+.privacy-wrap strong{
+  color: #6bfff7;
+  
+}
+.privacy-wrap a{
+  text-decoration: underline;
+  color: #fff;
+}
+.privacy-wrap h4{
+  color: #6bfff7;
+  font-size: 1.375rem;
+  margin-bottom: 0.625rem;
+}
+/* privacy page css end */
+
+/* sign up form css start */
+
+.signup-form {
+  background: #fff;
+  max-width: 37.5rem;
+  width: 100%;
+  margin: auto;
+  box-shadow: rgb(255 255 255 / 35%) 0px 5px 15px;
+  padding: 3.125rem;
+  border-radius: 15px;
+}
+.signup-wrap {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 1.5625rem;
+}
+.signup-heading h3 {
+  font-size: 1.875rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  text-align: center;
+  color: #d53bf0;
+  margin-bottom: 1.5625rem;
+}
+.signup-group input {
+  width: 100%;
+  height: 3rem;
+  padding: 0.9375rem;
+  border-radius: 8px;
+  border: 1px solid #777;
+  font-size: 0.75rem;
+}
+.signup-group {
+  margin: 1.25rem 0px;
+
+}
+.remember-me{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.signup-group input[type="checkbox"] {
+  height: 1.25rem;
+  width: 1.25rem;
+  accent-color: #d53bf0;
+}
+.remember-me span {
+  font-size: 0.875rem;
+}
+.sign-btns a {
+  width: 100%;
+  padding: 0.8125rem;
+  background: #d53bf0;
+  border: 2px solid #d53bf0;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #fff;
+  transition: all 0.3s linear;
+  cursor: pointer;
+  display: inline-block;
+  text-align: center;
+}
+
+.loginbtn a, .sign-btns a:hover {
+  background: #6bfff7;
+  border-color: #6bfff7;
+  color: #000;
+}
+.loginbtn a:hover{
+  background: #d53bf0;
+  border-color: #d53bf0;
+  color: #fff;
+}
+.already-account span {
+  text-align: center;
+  font-size: 0.9375rem;
+}
+.already-account {
+  margin-bottom: 0.5rem;
+  text-align: center;
+  margin-top: 1.5625rem;
+}
+/* signup form css end */
